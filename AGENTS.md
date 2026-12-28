@@ -122,9 +122,9 @@ biztalk_antigravity/
 
 ### 6.1. 환경 설정
 ```bash
-# uv를 사용한 가상환경 생성 및 의존성 설치
-uv venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
+# Python venv를 사용한 가상환경 생성 및 의존성 설치
+python -m venv .venv
+.venv\Scripts\activate  # macOS/Linux: source .venv/bin/activate
 pip install -r backend/requirements.txt
 ```
 
@@ -143,3 +143,8 @@ uvicorn main:app --reload --port 8000
 * 모든 변경사항이 발생하면 (예를 들어 기능이나 요구사항이 변경 되거나, 화면명세가 변경되거나, Source Code가 변경 되거나 라이브러리 버전이 변경되면) 관련된 markdown 문서들도 반드시 업데이트 합니다. 
 * 구현이 완료된 사항들은 `@PRD_업무말투변환기.md\2. 완료 체크리스트`에 모두 체크표시를 해서 완료 되었음을 반드시 표시하세요.
 * `@PRD_업무말투변환기.md\8. 단계별 구현 순서` 에서도 단계별로 구현이 완료되면 체크표시를 해서 완료 되었음을 반드시 표시하세요.
+
+---
+
+## 8. Plan을 수립한 결과를 plans/ 폴더에 md 형식으로 저장하세요.
+* 단계별 구현을 요청하면 먼저 단계별 plan markdown 문서를 @plans/ 폴더 아래에 작성하세요.
