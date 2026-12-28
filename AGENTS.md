@@ -115,3 +115,31 @@ biztalk_antigravity/
 - **Context7**: 패키지(`fastapi`, `langchain-upstage` 등) 최신 API 및 버전 확인 시 사용합니다.
 - **Playwright**: 프론트엔드 UI 렌더링, 수신 대상 선택, 변환 및 복사 동작 검증 시 활용할 수 있습니다.
 - **GitHub**: 저장소 연동 및 푸시가 필요할 때 사용자 확인 후 사용합니다.
+
+---
+
+## 6. 실행 및 테스트 (Running & Testing)
+
+### 6.1. 환경 설정
+```bash
+# uv를 사용한 가상환경 생성 및 의존성 설치
+uv venv .venv
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
+pip install -r backend/requirements.txt
+```
+
+### 6.2. 백엔드 실행
+```bash
+cd backend
+uvicorn main:app --reload --port 8000
+```
+
+### 6.3. 프론트엔드 확인
+- `frontend/index.html`은 `http://localhost:8000` 으로 확인합니다. 
+
+---
+
+## 7. @PRD_업무말투변환기.md 문서와 AGENTS.md 문서 항상 최신화 하기
+* 모든 변경사항이 발생하면 (예를 들어 기능이나 요구사항이 변경 되거나, 화면명세가 변경되거나, Source Code가 변경 되거나 라이브러리 버전이 변경되면) 관련된 markdown 문서들도 반드시 업데이트 합니다. 
+* 구현이 완료된 사항들은 `@PRD_업무말투변환기.md\2. 완료 체크리스트`에 모두 체크표시를 해서 완료 되었음을 반드시 표시하세요.
+* `@PRD_업무말투변환기.md\8. 단계별 구현 순서` 에서도 단계별로 구현이 완료되면 체크표시를 해서 완료 되었음을 반드시 표시하세요.
